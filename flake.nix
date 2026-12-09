@@ -50,7 +50,6 @@
               module = {
                 imports = [
                   ./config
-                  tree-sitter-rstml.nixvimModule
                 ];
               };
               extraSpecialArgs = { inherit inputs; };

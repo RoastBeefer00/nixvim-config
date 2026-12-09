@@ -27,6 +27,8 @@
     ./tf.nix
     ./todo.nix
     ./treesitter.nix
+    ./rstml.nix
+    ./render-markdown.nix
     ./trouble.nix
     ./quicker.nix
     ./neotest.nix
