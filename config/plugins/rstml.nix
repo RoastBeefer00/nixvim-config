@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ config, pkgs, inputs, ... }:
 let
   # rstml pins tree-sitter-rust ^0.21; newer versions break the generated parser.
   rustGrammar = pkgs.fetchFromGitHub {
@@ -48,7 +48,7 @@ let
 in
 {
   plugins.treesitter = {
-    grammarPackages = [ grammar ];
+    grammarPackages = config.plugins.treesitter.package.passthru.allGrammars ++ [ grammar ];
     languageRegister.rust_with_rstml = [ "rust" ];
   };
 }
