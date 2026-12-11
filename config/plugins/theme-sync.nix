@@ -12,12 +12,12 @@
     do
       local state = vim.fn.expand("~/.local/state/theme")
 
-      -- Rosé Pine paints strings gold; use foam (the soft cyan) instead. Palette names: love gold rose pine foam iris.
+      -- Rosé Pine paints strings gold; use iris (the soft purple) instead. Palette names: love gold rose pine foam iris.
       require("rose-pine").setup({
         highlight_groups = {
-          String = { fg = "foam" },
-          ["@string"] = { fg = "foam" },
-          ["@string.escape"] = { fg = "iris" },
+          String = { fg = "iris" },
+          ["@string"] = { fg = "iris" },
+          ["@string.escape"] = { fg = "rose" },
         },
       })
 
